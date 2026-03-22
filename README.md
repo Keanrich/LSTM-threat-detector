@@ -56,7 +56,7 @@ Deep learning addresses these gaps by:
 | 533 | Port Scanning | T1046 |
 | 550 | Integrity Change | T1070 |
 
-## 📈 Current Performance
+## Current Performance
 
 | Metric | Value | Interpretation |
 |--------|-------|----------------|
@@ -64,7 +64,7 @@ Deep learning addresses these gaps by:
 | Precision | 75% | When predicting attack, 75% are true attacks |
 | Recall | 2.6% | Only detects 2.6% of actual attacks |
 
-## ⚠️ Limitations (Still Not Perfect)
+## Limitations (Still Not Perfect)
 
 1. **Low Recall**: Model misses 97.4% of attacks (high false negatives)
 2. **Class Imbalance**: Normal events far outnumber attack events in training data
@@ -72,7 +72,7 @@ Deep learning addresses these gaps by:
 4. **Context Limitations**: No user behavior profiling or time-based features
 5. **Threshold Sensitivity**: Default threshold (0.33) may not be optimal
 
-## 🚀 Quick Start
+## Quick Start
 
 # Install dependencies
 pip install torch numpy scikit-learn
